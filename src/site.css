@@ -1,0 +1,127 @@
+/* AfriChoice Foods. Brand colours come from the logo. */
+:root{--gold:#ffba08;--green:#0b3b1e;--red:#d00000;--ink:#0c2615;--husk:#f6e7c1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.55 "Rethink Sans Variable","Avenir Next",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p,ol{margin:0}
+h1,h2,h3{font-weight:800;line-height:1.05;text-wrap:balance;letter-spacing:-.005em}
+h1{font-size:clamp(36px,5.2vw,68px)}
+h2{font-size:clamp(32px,4vw,50px)}
+h3{font-size:clamp(23px,2.2vw,30px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.wide{max-width:1240px;margin-inline:auto}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);align-items:center}
+.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:600;font-size:17px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#a80000}
+.skip{position:absolute;left:-999px;z-index:9;background:#fff;padding:12px}.skip:focus{left:8px;top:8px}
+
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);background:#fff}
+.logo{margin-right:auto}.logo img{width:104px}
+nav{display:flex;gap:4px}
+nav a{padding:11px 14px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.basket{min-height:46px;padding:8px 10px 8px 18px;border:0;border-radius:10px;background:var(--green);color:#fff;font-weight:600;font-size:16px;line-height:1;font-family:inherit;cursor:pointer}
+.basket span{display:inline-block;min-width:28px;margin-left:6px;padding:6px;border-radius:6px;background:var(--gold);color:var(--ink)}
+
+.hero{background:var(--gold);overflow:hidden}
+.say{max-width:1240px;margin:auto;padding:clamp(32px,4.5vw,64px) 0 0;width:calc(100% - max(10vw,32px));display:grid;grid-template-columns:1.35fr 1fr;gap:20px clamp(28px,5vw,80px);align-items:end}
+.say p{font-size:19px;font-weight:500;margin-bottom:20px;max-width:44ch}
+.shelf{position:relative;display:flex;justify-content:center;align-items:flex-end;padding:clamp(28px,3vw,44px) 2vw clamp(24px,3vw,44px);max-width:1500px;margin:auto}
+.shelf::before{content:"";position:absolute;inset:auto -50vw 0;height:34%;background:var(--green)}
+.shelf img{position:relative;width:22%;margin-inline:-1%;filter:drop-shadow(0 10px 8px #0005);animation:up .7s cubic-bezier(.2,.8,.2,1) backwards}
+.shelf .b0{width:23%}.shelf .b1{animation-delay:.08s}.shelf .b2{width:23.5%;z-index:2;animation-delay:.16s}.shelf .b3{width:20.5%;animation-delay:.24s}.shelf .b4{animation-delay:.32s}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:36px}
+.item{grid-column:span 2;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--husk)}
+.pic{display:grid;place-items:end center;height:360px;padding:30px 24px 0}
+.pic img{max-height:330px;width:auto;filter:drop-shadow(0 12px 10px #0004);transition:transform .3s}
+.item:hover .pic img{transform:translateY(-8px)}
+.info{display:flex;flex-direction:column;flex:1;gap:10px;padding:26px}
+.note{font-size:15px;font-weight:600}
+.buy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:auto;padding-top:10px}
+.price strong{font-size:26px;font-weight:800}.price s{margin-left:4px}
+.stockfish,.ijebu-garri{grid-column:span 3;flex-direction:row}
+.stockfish .pic,.ijebu-garri .pic{flex:0 0 46%;height:auto;min-height:420px;place-items:center;padding:28px 0 28px 24px}
+.stockfish .pic img,.ijebu-garri .pic img{max-height:380px}
+.stockfish .info,.ijebu-garri .info{justify-content:center}.stockfish .buy,.ijebu-garri .buy{margin-top:0}
+.stockfish{background:var(--green);color:#fff}.ijebu-garri{background:var(--gold)}
+.dried-pepper{background:var(--red);color:#fff}.dried-pepper .btn{background:#fff;color:var(--ink)}.dried-pepper .btn:hover{background:var(--husk)}
+.dried-pepper :focus-visible,.cook :focus-visible,.stockfish :focus-visible{outline-color:var(--gold)}
+.honey-beans{background:#dcebc4}
+
+.cook{background:var(--green);color:#fff}
+.cook h2+p{margin:14px 0 26px;font-size:19px}
+.dishes{display:grid;gap:8px}
+.dishes button{min-height:58px;padding:12px 20px;border:0;border-radius:10px;background:#164f2c;color:#fff;font-weight:600;font-size:20px;line-height:1.2;font-family:inherit;text-align:left;cursor:pointer}
+.dishes button:hover{background:#1d6338}
+.dishes button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.pot{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,40px);display:grid;gap:22px;justify-items:start}
+.bags{display:flex;justify-content:center;align-items:flex-end;width:100%;height:clamp(130px,18vw,225px)}
+.bags img{max-height:100%;max-width:37%;object-fit:contain;object-position:bottom;margin-inline:-1%;filter:drop-shadow(0 8px 8px #0003)}
+.pot p{margin-top:10px}
+
+.about{background:var(--husk)}.about .two{align-items:start}
+.lead{font-size:clamp(20px,2vw,25px);line-height:1.4;font-weight:500;margin-bottom:16px}
+.how ol{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.how li{border-top:4px solid var(--gold);padding-top:20px}.how p{margin-top:10px}
+footer{background:var(--gold)}
+footer img{justify-self:end;width:300px;background:#fff;border-radius:18px;padding:20px}
+.mail{display:inline-block;margin-top:18px;font-size:clamp(19px,2.3vw,28px);font-weight:600;text-underline-offset:6px;overflow-wrap:anywhere}
+footer .small{margin-top:40px}
+
+dialog{width:min(440px,100%);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;padding:24px;border:0;color:var(--ink);background:#fff}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#0c2615a6}
+.head{display:flex;justify-content:space-between;align-items:center}.head h2{font-size:32px}
+.head button,.qty button{min-width:44px;min-height:44px;border:0;border-radius:8px;background:var(--husk);color:inherit;font-weight:600;font-size:16px;line-height:1;font-family:inherit;cursor:pointer}.head button{padding:0 16px}
+#lines{flex:1;overflow:auto;margin-block:20px}
+.line{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;padding-block:14px;border-bottom:1px solid #e4dcc6}
+.line img{max-height:84px;width:auto;margin:auto}
+.qty{display:flex;align-items:center;gap:12px;margin-top:8px}.qty b{min-width:20px;text-align:center}.qty span{margin-left:auto;font-weight:600}
+.sum{display:grid;gap:14px}.sum p:first-child{display:flex;justify-content:space-between;align-items:baseline}.sum strong{font-size:28px}
+#copy{background:var(--husk);color:var(--ink)}#copy:hover{background:#ecd9a6}
+[hidden]{display:none!important}
+.toast{position:fixed;left:50%;bottom:24px;z-index:6;transform:translate(-50%,120px);padding:14px 22px;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;visibility:hidden;transition:transform .25s,visibility .25s;width:max-content;max-width:calc(100vw - 32px)}
+.toast.on{visibility:visible;transform:translate(-50%,0)}
+
+@media(max-width:1000px){
+ .item{grid-column:span 3}.stockfish,.ijebu-garri{flex-direction:column}
+ .stockfish .pic,.ijebu-garri .pic{flex:none;min-height:0;height:360px;padding:30px 24px 0;place-items:end center}
+ .stockfish .pic img,.ijebu-garri .pic img{max-height:330px}
+ .honey-beans{grid-column:span 6;flex-direction:row}.honey-beans .pic{flex:0 0 46%;height:340px;padding:24px 0 24px 24px;place-items:center}.honey-beans .pic img{max-height:290px}
+}
+@media(max-width:900px){.say{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){
+ html{scroll-padding-top:120px}
+ .top{flex-wrap:wrap;gap:0 12px;padding-bottom:0}.logo img{width:84px}
+ nav{order:3;width:100%;justify-content:space-between}nav a{padding:10px 4px}
+ .say,.two,.how ol{grid-template-columns:minmax(0,1fr)}
+ .say .btn{width:100%}
+ .shelf{padding-inline:0}.shelf img{flex:none;width:31%;margin-inline:-3%}.shelf .b0,.shelf .b2{width:32%}.shelf .b3{width:29%}
+ .item,.honey-beans{grid-column:1/-1;flex-direction:column}
+ .item .pic,.honey-beans .pic{flex:none;height:320px;padding:28px 24px 0;place-items:end center}
+ .item .pic img,.honey-beans .pic img{max-height:290px}
+ footer img{justify-self:start;width:220px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+html:has(dialog[open]){overflow:hidden}
+/* Phones held sideways: give the short screen back to the content */
+@media(max-height:500px){
+ html{scroll-padding-top:16px}.top{position:static}
+ dialog{overflow:auto}#lines{flex:none;overflow:visible}
+}
+/* Large desktop screens */
+@media(min-width:1700px){.wide,.say{max-width:1480px}.shelf{max-width:1640px}.pic{height:420px}.pic img{max-height:380px}}
+@media(max-width:340px){nav a{font-size:16px}.info{padding:20px}dialog{padding:16px}}
+p{text-wrap:pretty}
+.top{padding-inline:max(5vw,16px,(100% - 1240px)/2)}
+@media(min-width:1700px){.top{padding-inline:max(5vw,(100% - 1480px)/2)}}
+@media(max-height:500px) and (min-width:560px){
+ .logo img{width:72px}.top{padding-block:4px}
+ .say{grid-template-columns:1.1fr 1fr;padding-top:18px;gap:24px}.say h1{font-size:32px}.say p{font-size:16px;margin-bottom:12px}
+ .shelf{padding-top:16px}
+}
